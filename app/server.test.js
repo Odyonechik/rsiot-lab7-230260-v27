@@ -24,6 +24,7 @@ test('status endpoint identifies alerts application', async () => {
     const body = await response.json();
     assert.equal(response.status, 200);
     assert.equal(body.app, 'alerts');
+    assert.equal(body.release, 'revert-demo');
     assert.equal(body.variant, 27);
   } finally {
     await new Promise(resolve => server.close(resolve));
