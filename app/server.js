@@ -19,7 +19,6 @@ function createServer() {
         app: APP_NAME,
         status: 'running',
         version: VERSION,
-        release: 'revert-demo',
         variant: 27
       }));
     }
