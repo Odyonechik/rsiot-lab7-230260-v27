@@ -23,7 +23,7 @@ spec:
     spec:
       containers:
         - name: alerts
-          image: ghcr.io/odyonechik/alerts:80d2fc10f319a1c7292e8f9897343deeda292185
+          image: ghcr.io/odyonechik/alerts:3e0abc798af427e54bf19bb7e55b7bb7bacef9f8
           imagePullPolicy: Always
           ports:
             - name: http
