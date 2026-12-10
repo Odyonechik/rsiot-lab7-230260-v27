@@ -1,0 +1,13 @@
+{
+  "name": "alerts",
+  "version": "1.0.0",
+  "private": true,
+  "description": "RSIOT lab 7 variant 27 alerts service",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
